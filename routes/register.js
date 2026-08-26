@@ -11,14 +11,14 @@ const router = express.Router();
 // ------------------------------------
 // POST /register
 // ------------------------------------
-
-  router.post(
-  "/",
+//  router.post("/", (req,res)=>{
+//   res.send("This is register page")
+//  })
+  router.post("/",
 
   upload.single("picture"),
 
-  async(req, res) => {   
-
+    async(req, res) => {   
 
       // --------------------------------
       // Get form data
