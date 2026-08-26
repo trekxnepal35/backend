@@ -61,7 +61,7 @@ app.use(
   // Routes
   // ------------------------------------
   
-  app.use("/", registerRouter);
+  app.use("/register", registerRouter);
 app.use("/api/products", productRouter)
 
 
