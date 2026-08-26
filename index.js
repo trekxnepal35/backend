@@ -81,6 +81,16 @@ app.get("/product", verifyAccess, async (req, res) => {
     }
 
 })
+
+// Test API
+
+app.get("/", (req, res) => {
+    res.json({
+        success: true,
+        message: "API is running"
+    });
+});
+
 // Getting Single Product
 app.get("/product/:name", verifyAccess, async (req, res) => {
     const productName = req.params.name
