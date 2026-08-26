@@ -38,13 +38,7 @@ connectDB();
 app.use(express.json())
 app.use(cors())
 
-app.use(cors({
-    origin: [
-        "https://my-nutrify.netlify.app"
-       
-    ],
-    credentials: true
-}));
+
 
 const JWT_secretKey = process.env.JWT_secretKey
 
